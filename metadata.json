@@ -1,0 +1,8 @@
+{
+  "name": "أذان عدن",
+  "description": "تطبيق مواقيت الصلاة والأذكار اليومية والمسبحة الرقمية لعدن، اليمن",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
